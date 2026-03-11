@@ -1,0 +1,19 @@
+{
+  "name": "pi-context-view",
+  "version": "1.0.0",
+  "description": "Visual context usage viewer for pi — shows token consumption as a colored grid with per-category breakdown",
+  "type": "module",
+  "keywords": [
+    "pi-package"
+  ],
+  "license": "MIT",
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-tui": "*"
+  }
+}
